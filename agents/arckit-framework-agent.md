@@ -4,6 +4,7 @@ description: "Transform existing project artifacts into a structured, phased fra
 mainAgent: false
 subagent: true
 model: inherit
+tools: [read_file, write_file, run_command, manage_task]
 inheritMcp: true
 ---
 

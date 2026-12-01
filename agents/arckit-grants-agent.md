@@ -4,6 +4,7 @@ description: "Research UK government grants, charitable funding, and accelerator
 mainAgent: false
 subagent: true
 model: inherit
+tools: [read_file, write_file, run_command, manage_task, search_web, read_url_content]
 inheritMcp: true
 ---
 

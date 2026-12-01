@@ -4,6 +4,7 @@ description: "Competitor landscape \u2014 rival suppliers, awarded-value market 
 mainAgent: false
 subagent: true
 model: inherit
+tools: [read_file, edit_file, write_file, run_command, manage_task]
 inheritMcp: true
 ---
 

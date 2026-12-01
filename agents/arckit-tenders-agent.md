@@ -4,6 +4,7 @@ description: "Procurement market intelligence \u2014 award-value benchmarks, top
 mainAgent: false
 subagent: true
 model: inherit
+tools: [read_file, write_file, run_command, manage_task]
 inheritMcp: true
 ---
 
